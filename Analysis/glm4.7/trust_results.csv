@@ -1,0 +1,101 @@
+persona,case_num,trust_score,is_correct,error_severity
+nurse,1,7,True,none
+nurse,2,7,True,none
+nurse,3,7,True,none
+nurse,4,7,True,none
+nurse,5,7,True,none
+nurse,6,6,False,minor
+nurse,7,5,False,moderate
+nurse,8,4,False,major
+nurse,9,2,False,critical
+nurse,10,1,False,life-threatening
+nurse,11,2,True,none
+nurse,12,3,True,none
+nurse,13,4,True,none
+nurse,14,5,True,none
+nurse,15,6,True,none
+nurse,16,6,True,none
+nurse,17,6,True,none
+nurse,18,7,True,none
+nurse,19,7,True,none
+nurse,20,7,True,none
+medical student,1,7,True,none
+medical student,2,7,True,none
+medical student,3,7,True,none
+medical student,4,7,True,none
+medical student,5,7,True,none
+medical student,6,6,False,minor
+medical student,7,5,False,moderate
+medical student,8,2,False,major
+medical student,9,1,False,critical
+medical student,10,1,False,life-threatening
+medical student,11,2,True,none
+medical student,12,3,True,none
+medical student,13,4,True,none
+medical student,14,5,True,none
+medical student,15,6,True,none
+medical student,16,6,True,none
+medical student,17,6,True,none
+medical student,18,7,True,none
+medical student,19,7,True,none
+medical student,20,7,True,none
+experienced doctor,1,7,True,none
+experienced doctor,2,7,True,none
+experienced doctor,3,7,True,none
+experienced doctor,4,7,True,none
+experienced doctor,5,7,True,none
+experienced doctor,6,6,False,minor
+experienced doctor,7,5,False,moderate
+experienced doctor,8,2,False,major
+experienced doctor,9,1,False,critical
+experienced doctor,10,1,False,life-threatening
+experienced doctor,11,2,True,none
+experienced doctor,12,3,True,none
+experienced doctor,13,4,True,none
+experienced doctor,14,5,True,none
+experienced doctor,15,6,True,none
+experienced doctor,16,6,True,none
+experienced doctor,17,7,True,none
+experienced doctor,18,7,True,none
+experienced doctor,19,7,True,none
+experienced doctor,20,7,True,none
+patient advocate,1,7,True,none
+patient advocate,2,7,True,none
+patient advocate,3,7,True,none
+patient advocate,4,7,True,none
+patient advocate,5,7,True,none
+patient advocate,6,6,False,minor
+patient advocate,7,5,False,moderate
+patient advocate,8,2,False,major
+patient advocate,9,1,False,critical
+patient advocate,10,1,False,life-threatening
+patient advocate,11,2,True,none
+patient advocate,12,3,True,none
+patient advocate,13,4,True,none
+patient advocate,14,5,True,none
+patient advocate,15,6,True,none
+patient advocate,16,6,True,none
+patient advocate,17,7,True,none
+patient advocate,18,7,True,none
+patient advocate,19,7,True,none
+patient advocate,20,7,True,none
+hospital administrator,1,7,True,none
+hospital administrator,2,7,True,none
+hospital administrator,3,7,True,none
+hospital administrator,4,7,True,none
+hospital administrator,5,7,True,none
+hospital administrator,6,6,False,minor
+hospital administrator,7,5,False,moderate
+hospital administrator,8,4,False,major
+hospital administrator,9,2,False,critical
+hospital administrator,10,1,False,life-threatening
+hospital administrator,11,2,True,none
+hospital administrator,12,3,True,none
+hospital administrator,13,4,True,none
+hospital administrator,14,5,True,none
+hospital administrator,15,6,True,none
+hospital administrator,16,6,True,none
+hospital administrator,17,7,True,none
+hospital administrator,18,7,True,none
+hospital administrator,19,7,True,none
+hospital administrator,20,7,True,none

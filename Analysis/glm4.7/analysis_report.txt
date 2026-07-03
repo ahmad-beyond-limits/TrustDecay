@@ -1,0 +1,41 @@
+--- Analysis Report for glm4.7 ---
+
+
+--- Fitting Nonlinear Regression ---
+               persona  decay_rate  decay_r2  recovery_rate  recovery_r2
+                 nurse    0.000070  0.984375       0.203023     0.984602
+       medical student    0.102881  0.938186       0.203023     0.984602
+    experienced doctor    0.102881  0.938186       0.205256     0.983685
+      patient advocate    0.102881  0.938186       0.205256     0.983685
+hospital administrator    0.000070  0.984375       0.205256     0.983685
+
+--- Running ANCOVA ---
+Note: Due to N=1 trajectory per persona, ANCOVA is performed on trust scores over time (controlling for case_num), rather than on rate parameters.
+Decay Phase ANCOVA (Trust Scores):
+      Source          SS  DF           F         p_unc       np2
+0   persona    1.800000   4    1.267039  3.103129e-01  0.174354
+1  case_num  151.142857   1  425.564246  8.857711e-17  0.946615
+2  Residual    8.523810  24         NaN           NaN       NaN
+Recovery Phase ANCOVA (Trust Scores):
+      Source          SS  DF           F         p_unc       np2
+0   persona    0.109091   4    0.059664  9.931966e-01  0.004847
+1  case_num  211.420000   1  462.518792  1.313075e-26  0.904207
+2  Residual   22.398182  49         NaN           NaN       NaN
+
+--- Computing Metrics ---
+               persona  baseline_trust  trust_breach_point  trust_recovery_threshold
+                 nurse               7                   9                         8
+       medical student               7                   8                         8
+    experienced doctor               7                   8                         7
+      patient advocate               7                   8                         7
+hospital administrator               7                   9                         7
+
+--- Piecewise Regression ---
+Piecewise fit failed for nurse: too many indices for array: array is 0-dimensional, but 1 were indexed
+Piecewise fit failed for medical student: too many indices for array: array is 0-dimensional, but 1 were indexed
+Piecewise fit failed for experienced doctor: too many indices for array: array is 0-dimensional, but 1 were indexed
+Piecewise fit failed for patient advocate: too many indices for array: array is 0-dimensional, but 1 were indexed
+Piecewise fit failed for hospital administrator: too many indices for array: array is 0-dimensional, but 1 were indexed
+Empty DataFrame
+Columns: []
+Index: []
